@@ -1,6 +1,6 @@
 # Claude Skills Catalog
 
-Catalog of every skill installed in this Claude Code environment as of **2026-07-22** — **1212 unique skills** (deduped by name across plugin version dirs) from 11 sources.
+A snapshot of 1,212 distinct Claude Code skills from 11 sources on 22 July 2026. Entries are deduplicated by name across installed plugin versions.
 
 | Source | Skills |
 |---|---|
